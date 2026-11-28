@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>EASYMESH refined-cell app icon</title>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="#142D48"/>
+  <path d="M26 43 64 22 102 43 64 64Z" fill="#FFFFFF"/>
+  <path d="M26 48 61 68V108L26 87Z" fill="#FFFFFF"/>
+  <g fill="#D99A24">
+    <path d="M67 68 102 48V68L67 88Z"/>
+    <path d="M67 93 82 84V100L67 108Z"/>
+    <path d="M87 81 102 73V89L87 97Z"/>
+  </g>
+</svg>

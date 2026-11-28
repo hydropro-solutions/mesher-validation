@@ -1,0 +1,117 @@
+{
+  "case": "SOBC",
+  "mesh_time": 5,
+  "scope": "Mesh inspection only; no CFD simulation results",
+  "points": 1536515,
+  "cells": 1464724,
+  "faces": 4465168,
+  "internal_faces": 4391917,
+  "boundary_faces": 73251,
+  "patches": 7,
+  "hull_faces": 20044,
+  "hull_vertices": 20396,
+  "input_cells_reported_by_mesher": 1374453,
+  "inserted_cells": 90271,
+  "result": "SUCCESS_PARTIAL",
+  "effective_schedule": {
+    "first_height_mm": 1.5,
+    "layers": 5,
+    "growth": 1.1,
+    "requested_total_path_mm": 9.15765
+  },
+  "layer_area_coverage_percent": [
+    98.8006555660646,
+    98.62729669730855,
+    98.22740783274527,
+    96.26771098281367,
+    94.8107010867766
+  ],
+  "new_cells_by_layer": [
+    18893,
+    18766,
+    18543,
+    17316,
+    16753
+  ],
+  "moving_original_vertices_percent": 90.38536968032948,
+  "vertices_reaching_requested_path_percent": 68.04765640321632,
+  "cumulative_front_path_mm_quantiles": {
+    "min": 0.0,
+    "p10": 1.5000000000000009,
+    "median": 9.157650000000004,
+    "p90": 9.157650000000045,
+    "max": 9.157650000000507
+  },
+  "independent_python_fv_cell_volume_m3": {
+    "min": 1.004921635786808e-08,
+    "max": 0.008000000000000127,
+    "sum": 719.7898699459606
+  },
+  "independent_python_internal_nonorthogonality_deg": {
+    "max": 69.99934081809084,
+    "arithmetic_mean_angle": 1.0748759119896611,
+    "acos_mean_cosine_as_reported_by_checker": 5.309855502102224,
+    "median": 0.0,
+    "p95": 3.8605771473304547,
+    "p99": 25.239401820679227
+  },
+  "centroid_line_skewness_proxy_quantiles": {
+    "median": 4.4408920985006025e-15,
+    "p95": 0.03413693171519656,
+    "p99": 0.15830263420703528
+  },
+  "equivalent_cell_length_mm_quantiles": {
+    "min": 2.157963355036636,
+    "p01": 4.893568938804127,
+    "median": 25.00000000000026,
+    "p95": 100.00000000000043,
+    "p99": 200.00000000000014,
+    "max": 200.00000000000108
+  },
+  "reported_extrusion_seconds": 526.1770606,
+  "reported_peak_memory_MiB": 1898.75,
+  "checkmesh_author_supplied": {
+    "version": "2512",
+    "result": "Mesh OK",
+    "regions": 1,
+    "min_volume_m3": 1.0049216e-08,
+    "max_volume_m3": 0.008,
+    "total_volume_m3": 719.78987,
+    "max_nonorthogonality_deg": 69.999341,
+    "mean_nonorthogonality_deg": 5.3098555,
+    "max_skewness": 3.3500284,
+    "max_aspect_ratio": 50.558965,
+    "max_cell_openness": 4.369413e-16,
+    "cell_types": {
+      "hexahedra": 1427377,
+      "prisms": 2401,
+      "wedges": 2328,
+      "tet_wedges": 2327,
+      "polyhedra": 30291
+    }
+  },
+  "visualization": {
+    "coordinate_precision": "float64 restored from original ASCII points in verified VTK point order",
+    "sections": "Crinkle sections: original whole cells crossed by the reference plane; not planar cuts",
+    "surface": "Unmirrored original half-domain hull patch",
+    "animation": "Camera orbit of static time-5 mesh, not simulation or mesh evolution",
+    "wall_colouring": "Cumulative front paths mapped to original wall vertices; not wall displacement",
+    "section_colour_scale_m": {
+      "domain_longitudinal_transverse": [
+        0.002157963355036636,
+        0.2
+      ],
+      "near_wall_detail": [
+        0.002157963355036636,
+        0.025
+      ]
+    }
+  },
+  "data_policy": "Final-time mesh topology provided only in dedicated ZIP; no STL, previous meshes, point paths or full configs exported",
+  "download": {
+    "file": "sobc-time5-mesh.zip",
+    "bytes": 46679680,
+    "sha256": "12f505005842b559085d701f1b695edf256a9275a7b9de67bcbc346e56f908d8",
+    "layout": "Static constant/polyMesh populated exclusively from source mesh time 5; empty inspection time 0"
+  }
+}

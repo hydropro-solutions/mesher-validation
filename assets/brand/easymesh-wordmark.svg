@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="329" height="40" viewBox="0 0 329 40">
+  <title>EASYMESH</title>
+  <g fill="#142D48" fill-rule="evenodd">
+    <path transform="translate(0 0)" d="M0 0H30V8H9V16H27V24H9V32H30V40H0Z"/>
+    <path transform="translate(37 0)" d="M0 40 14 0H24L38 40H28L25 30H12L9 40ZM15 22H22L18.5 10Z"/>
+    <path transform="translate(82 0)" d="M6 0H31V8H10V16H25L31 22V34L25 40H0V32H21V24H6L0 18V6Z"/>
+    <path transform="translate(120 0)" d="M0 0H11L20 15 29 0H40L25 24V40H15V24Z"/>
+    <path transform="translate(167 0)" d="M0 40V0H10L22 17 34 0H44V40H34V15L22 31 10 15V40Z"/>
+    <path transform="translate(218 0)" d="M0 0H30V8H9V16H27V24H9V32H30V40H0Z"/>
+    <path transform="translate(255 0)" d="M6 0H31V8H10V16H25L31 22V34L25 40H0V32H21V24H6L0 18V6Z"/>
+    <path transform="translate(293 0)" d="M0 0H9V16H27V0H36V40H27V24H9V40H0Z"/>
+  </g>
+</svg>

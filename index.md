@@ -21,6 +21,18 @@ description: HydroPro mesher validation covering geometry-only mesh inspection a
 ## Geometry-only benchmark cases
 
 <div class="card-grid">
+
+  <article class="case-card">
+    <img src="{{ '/cases/sobc/images/sobc_longitudinal.png' | relative_url }}" alt="SOBC final mesh crinkle section">
+    <div class="case-card-body">
+      <div class="scope-line">FINAL MESH &middot; BOUNDARY-LAYER EXTRUSION &middot; NO CFD RUN</div>
+      <h3>SOBC</h3>
+      <p>Final-time hull mesh with five committed extrusion layers, per-layer wall-area coverage, crinkle sections, and a mesh-only download.</p>
+      <div class="metric-row"><div class="metric"><div class="metric-label">Cells</div><div class="metric-value">1,464,724</div></div><div class="metric"><div class="metric-label">Layer 5 coverage</div><div class="metric-value">94.81%</div></div></div>
+      <p><a class="button button-primary" href="{{ '/cases/sobc/' | relative_url }}">Inspect SOBC mesh</a></p>
+    </div>
+  </article>
+
   <article class="case-card">
     <img src="{{ '/cases/kcs/images/kcs_slice_longitudinal.png' | relative_url }}" alt="KCS crinkle-style longitudinal mesh view">
     <div class="case-card-body">

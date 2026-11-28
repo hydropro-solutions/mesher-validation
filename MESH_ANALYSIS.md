@@ -23,3 +23,26 @@ Equivalent cell length is `V^(1/3)`. The non-orthogonality and skewness values a
 ## Downloadable dataset
 
 The repository includes a geometry-only ZIP containing only the OpenFOAM mesh topology needed for inspection: `points`, `faces`, `owner`, `neighbour`, and `boundary`, plus an empty `foam.foam` marker for each case. It contains no CFD run results.
+
+
+## SOBC final-mesh inspection
+
+SOBC analyzes only mesh time 5. The page keeps the existing surface/crinkle and
+three-distribution presentation. Polygon-face and signed-pyramid geometry is
+computed in Python from double-precision source points. The minimum and total
+volumes and maximum non-orthogonality agree with the supplied mesh check.
+The checker's average angle is reproduced as acos(mean(cos(theta))); it is not
+the arithmetic mean of the individual angles. The percentile table uses the
+individual internal-face angles.
+
+The centroid-line skewness proxy is the shortest distance from a face centre
+to the owner-neighbour centreline divided by centre separation. Its displayed
+histogram retains the lower 99.5% of samples; percentiles use all samples.
+It is not substituted for the native checker's skewness statistic.
+
+Layer coverage is based on original wall area and is separate from vertex-path
+coverage or the fraction reaching the full requested path. The front-path map
+is not physical-wall motion. The orbit is a static final-mesh camera view.
+Only the five final mesh topology files are distributed, with a minimal viewer
+marker and inspection controlDict. No STL, prior mesh times, original configs,
+CFD results or diagnostic point paths are included in the SOBC download.

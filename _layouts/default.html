@@ -11,8 +11,13 @@
   <header class="site-header">
     <div class="container header-inner">
       <div class="brand-block">
-        <a class="brand" href="{{ '/' | relative_url }}">HydroPro</a>
-        <div class="brand-sub">Mesher Validation</div>
+        <a class="brand" href="{{ '/' | relative_url }}" aria-label="EASYMESH by HydroPro — home">
+          <span class="brand-logo">
+            <img src="{{ '/assets/brand/easymesh.svg' | relative_url }}" alt="" width="44" height="44">
+            <img src="{{ '/assets/brand/easymesh-wordmark.svg' | relative_url }}" alt="EASYMESH" width="181" height="22">
+          </span>
+        </a>
+        <div class="brand-sub">by HydroPro · Mesher Validation</div>
       </div>
       <nav class="site-nav">
         <a href="{{ '/' | relative_url }}">Home</a>
@@ -27,10 +32,17 @@
     {{ content }}
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer" id="contact">
     <div class="container footer-inner">
-      <div>HydroPro · Automated meshing, marine hydrodynamics, complex CFD simulation, and engineering software.</div>
-      <div class="footer-small">Geometry-only benchmark pages are explicitly separated from legacy CFD-result validation pages.</div>
+      <div>
+        <strong>HydroPro</strong>
+        <div class="footer-small">Automated meshing, marine hydrodynamics, and engineering software.</div>
+      </div>
+      <address class="footer-contact">
+        <strong>Contact</strong>
+        <a href="mailto:hydropro.oe@gmail.com">hydropro.oe@gmail.com</a>
+        <a href="https://www.linkedin.com/company/hydropr/" target="_blank" rel="noopener noreferrer">HydroPro on LinkedIn</a>
+      </address>
     </div>
   </footer>
 </body>
